@@ -26,6 +26,8 @@ Open a separate folder for your prototype project (for example `my-paywall-proto
 
 > Build a clickable mobile prototype from this Figma design: FIGMA LINK. Start on the home feed; tapping the first article opens the article screen. Put it inside an iPhone device frame and run it on a localhost so I can try it.
 
+Every prototype here is shown inside an iPhone device frame. If yours doesn't have one yet, ask Cursor to add it ("Put it inside an iPhone device frame") before you publish.
+
 Keep giving feedback in the same chat ("make the transition smoother", "the paywall should appear later") until it feels right.
 
 ## 3. Add the prototype to your gallery
