@@ -25,5 +25,14 @@
     "author": "Meaz Hajdarovic",
     "email": "meaz.hajdarovic@cnn.com",
     "updated": "2026-11-25"
+  },
+  {
+    "slug": "registration-hide-my-email",
+    "project": "Registration",
+    "title": "Hide My Email sign-in",
+    "description": "Sign-in for people who signed up with Apple's Hide My Email: the last-used social button is labeled, and Continue with Apple opens the native sheet before the home feed and welcome toast. Includes a control panel for last-used method and test emails.",
+    "author": "Meaz Hajdarovic",
+    "email": "meaz.hajdarovic@cnn.com",
+    "updated": "2026-11-30"
   }
 ]
