@@ -2,29 +2,11 @@
   {
     "slug": "cnn-article-paywall",
     "project": "Article paywall",
-    "title": "After scroll",
-    "description": "Home feed into an article. The paywall appears after a short scroll, with Basic and All Access plans, App Store pay sheet, purchase confirmation, and the unlocked article.",
+    "title": "Article paywall",
+    "description": "Home feed into an article with a paywall, Basic and All Access plans, App Store pay sheet, purchase confirmation, and the unlocked article. Includes a control panel to switch between three variants: the paywall after a short scroll, as soon as the article opens, or placed in the article.",
     "author": "Meaz Hajdarovic",
     "email": "meaz.hajdarovic@cnn.com",
-    "updated": "2026-11-25"
-  },
-  {
-    "slug": "cnn-article-paywall-on-land",
-    "project": "Article paywall",
-    "title": "On landing",
-    "description": "Same flow, but the paywall appears as soon as the article opens, before any scrolling.",
-    "author": "Meaz Hajdarovic",
-    "email": "meaz.hajdarovic@cnn.com",
-    "updated": "2026-11-25"
-  },
-  {
-    "slug": "cnn-article-paywall-inline",
-    "project": "Article paywall",
-    "title": "In article",
-    "description": "The article opens fully readable. Scrolling down fades the text into a paywall placed in the article; scrolling back up keeps the article visible.",
-    "author": "Meaz Hajdarovic",
-    "email": "meaz.hajdarovic@cnn.com",
-    "updated": "2026-11-25"
+    "updated": "2026-12-02"
   },
   {
     "slug": "registration-hide-my-email",
