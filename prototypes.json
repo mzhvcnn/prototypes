@@ -6,7 +6,7 @@
     "description": "Subscribe on the home feed opens plan selection with All Access Annual selected, annual and monthly pricing, a scrollable legal box, the App Store pay sheet with its processing state, and the purchase confirmation.",
     "author": "Meaz Hajdarovic",
     "email": "meaz.hajdarovic@cnn.com",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   {
     "slug": "cnn-plan-selection-tablet",
@@ -15,7 +15,7 @@
     "description": "The same plan selection flow laid out for iPad in landscape: home feed, side-by-side All Access and Basic plans, App Store pay sheet with its processing state, and the purchase confirmation.",
     "author": "Meaz Hajdarovic",
     "email": "meaz.hajdarovic@cnn.com",
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   {
     "slug": "cnn-article-paywall",
