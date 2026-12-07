@@ -3,7 +3,7 @@
     "slug": "cnn-watch-free-preview",
     "project": "Watch",
     "title": "Free preview paywall",
-    "description": "Open the Watch tab to start a free preview with a live countdown. When it hits zero the paywall slides up with Annual selected, Annual and Monthly toggle, and View all plans opening the plan selection screen. Purchase with the App Store pay sheet and land back on Watch with the preview gone and the video playing without limit. Includes a control panel for the preview length.",
+    "description": "Open the Watch tab to start a free preview with a Preview ends in M:SS countdown and a View plans button. At 0:00 the endslate appears and the paywall sheet slides up with Annual selected, an Annual/Monthly toggle, a 40% off promo with legal footnote, and View all plans opening the plan selection screen. Purchase with the App Store pay sheet and land back on Watch with the preview removed and the video playing without limit. Includes a control panel for the preview length.",
     "author": "Meaz Hajdarovic",
     "email": "meaz.hajdarovic@cnn.com",
     "updated": "2026-12-07"
