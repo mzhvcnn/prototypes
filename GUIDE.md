@@ -14,7 +14,7 @@ It takes about 15 minutes the first time.
 
 In Cursor, choose **File > Open Folder**, make a new empty folder called `prototypes`, and open it. Then open the agent chat (Cmd+L) and paste this prompt, replacing the name and email with your own:
 
-> Create a prototype gallery in this folder and publish it as a public GitHub Pages site, using a new public GitHub repo called `prototypes` on my account. Copy the gallery design from https://github.com/mzhvcnn/prototypes: the `index.html` page with the project sidebar and guide, the `GUIDE.md`, the `prototypes.json` format, the `README.md`, and an empty `.nojekyll` file. Start with an empty prototype list and don't copy any of the existing prototype folders. My name for the "Designed by" credit is **Your Name** and my email is **you@cnn.com**. When it's live, send me the link.
+> Create a prototype gallery in this folder and publish it as a public GitHub Pages site, using a new public GitHub repo called `prototypes` on my account. Copy the gallery design from https://github.com/mzhvcnn/prototypes: the `index.html` page with the project sidebar and guide, the `breadcrumbs.js` script, the `GUIDE.md`, the `prototypes.json` format, the `README.md`, and an empty `.nojekyll` file. Start with an empty prototype list and don't copy any of the existing prototype folders. My name for the "Designed by" credit is **Your Name** and my email is **you@cnn.com**. When it's live, send me the link.
 
 If Cursor asks you to sign in to GitHub, follow its steps. It usually opens a browser page with a one-time code, which you approve once.
 
@@ -34,7 +34,7 @@ Keep giving feedback in the same chat ("make the transition smoother", "the payw
 
 In the prototype's chat, paste:
 
-> Export this prototype as a single standalone HTML file that works offline, then publish it to my gallery repo at `~/PATH/TO/prototypes`. Put it in the project **Project name** with the title **Prototype title** and a one-sentence description, and add a thumbnail screenshot. Push it, check that the live link works, and send me the link.
+> Export this prototype as a single standalone HTML file that works offline, then publish it to my gallery repo at `~/PATH/TO/prototypes`. Put it in the project **Project name** with the title **Prototype title** and a one-sentence description, add a thumbnail screenshot, and add the breadcrumbs script (`<script src="../breadcrumbs.js" defer></script>` before `</body>`). Push it, check that the live link works, and send me the link.
 
 The gallery updates a minute or two after the push. Each prototype gets its own link, and each project gets one too (for example `.../prototypes/#article-paywall`) for sharing a single project.
 
